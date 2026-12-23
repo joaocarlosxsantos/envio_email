@@ -7,7 +7,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "description": "Ferramenta interna para envio de e-mails em massa via BCC.",
   "dependencies": {
     "nodemailer": "^6.9.14"
